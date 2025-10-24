@@ -1,0 +1,63 @@
+/* ======================
+   BASICS STYLES | RESETS
+   ====================== */
+:is(*, *::before, *::after) {
+	/* Box Model */
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+/* =====================
+   CSS CUSTOM PROPERTIES
+   ===================== */
+:root {
+	--primary-color: #fc5d66;
+	--seconday-color: #ffc05a;
+	--light-color: #f9fafb;
+	--dark-color: #272d35;
+}
+
+html {
+	/* Visual Effects */
+	scroll-behavior: smooth;
+}
+
+body {
+	/* Typography */
+	font-family: "Open Sans", sans-serif;
+	line-height: 1.6;
+}
+
+a {
+	/* Typography */
+	text-decoration: none;
+}
+
+img {
+	/* Layout Properties */
+	display: block;
+
+	/* Box Model */
+	max-width: 100%;
+}
+
+:is(ul, li) {
+	/* Box Model */
+	list-style: none;
+}
+
+/* ==========================
+	 MEDIA QUERIES (Responsive)
+	 ========================== */
+@media (max-width: 1200px) {
+}
+
+@media (max-width: 992px) {
+}
+
+@media (max-width: 768px) {
+}
+
+@media (max-width: 576px) {
+}
