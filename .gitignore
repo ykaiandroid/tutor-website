@@ -1,0 +1,9 @@
+# Node.js dependencies
+node_modules/
+
+# Mac OS
+.DS_Store
+
+# Sublime Text
+tutor.sublime-project
+tutor.sublime-workspace
