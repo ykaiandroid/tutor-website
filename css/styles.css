@@ -96,6 +96,26 @@ img {
 	transform: scale(1.03);
 }
 
+.section-header {
+	/* Box Model */
+	max-width: 750px;
+	margin: 0 auto;
+	margin-bottom: 3rem;
+
+	/* Typography */
+	text-align: center;
+}
+
+.heading-border {
+	/* Box Model */
+	width: 64px;
+	height: 4px;
+	margin: 0 auto 2rem;
+
+	/* Visual Effects */
+	background-color: var(--primary-color);
+}
+
 /* =================
 	 NAVBAR COMPONENTS
 	 ================= */
@@ -228,7 +248,7 @@ img {
 
 .navbar--scroll {
 	/* Visual Effects */
-	background-color: rgba(235, 77, 85, 0.7);
+	background-color: rgba(235, 77, 85, 0.8);
 	backdrop-filter: blur(10px);
 }
 
@@ -304,6 +324,59 @@ img {
 	padding-bottom: 8rem;
 }
 
+/* === LEARN SECTION - BLOCK === */
+.learn {
+}
+
+/* === LEARN SECTION - ELEMENT === */
+.learn__title {
+	/* Box Model */
+	margin-bottom: 0.5rem;
+
+	/* Typography */
+	font-size: 2rem;
+	font-weight: 700;
+	color: var(--dark-color);
+}
+
+.learn__description {
+	/* Typography */
+	font-size: 1.3rem;
+	color: var(--dark-color);
+}
+
+.learn__topics {
+	/* Layout Properties */
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 2rem;
+}
+
+.learn-topics__image-wrapper {
+	/* Layout Properties */
+	overflow: hidden;
+
+	/* Box Model */
+	border-radius: 8px;
+
+	/* Visual Effects */
+	transition: transform 0.3s ease-in-out;
+}
+
+.learn-topics__image-wrapper:hover {
+	/* Visual Effects */
+	box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+	transform: scale(1.05);
+}
+
+.learn__topic-title {
+	/* Box Model */
+	margin: 0.5rem 0;
+	/* Typography */
+	font-size: 1rem;
+	font-weight: 700;
+}
+
 /* ==========================
 	 MEDIA QUERIES (Responsive)
 	 ========================== */
@@ -323,6 +396,12 @@ img {
 	.hero__heading {
 		/* Typography */
 		font-size: 3rem;
+	}
+
+	/* === LEARN SECTION - ELEMENT === */
+	.learn__topics {
+		/* Layout Properties */
+		grid-template-columns: repeat(3, 1fr);
 	}
 }
 
@@ -345,6 +424,12 @@ img {
 		/* Box Model */
 		max-width: 600px;
 		margin-top: 2rem;
+	}
+
+	/* === LEARN SECTION - ELEMENT === */
+	.learn__topics {
+		/* Layout Properties */
+		grid-template-columns: repeat(2, 1fr);
 	}
 }
 
@@ -380,6 +465,14 @@ img {
 		/* Box Model */
 		max-width: 350px;
 	}
+
+	/* === LEARN SECTION - ELEMENT === */
+	.learn__topics {
+		/* Layout Properties */
+		grid-template-columns: 1fr;
+		justify-items: center;
+	}
+
 	/* === UTILITIES | HELPERS */
 	.container {
 		/* Box Model */
