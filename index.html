@@ -21,7 +21,107 @@
 		<title>Welcome To Tutor</title>
 	</head>
 	<body>
-		<h1>Tutor</h1>
+		<nav class="navbar">
+			<div class="navbar__container navbar__container--flex">
+				<a href="index.html" class="navbar__brand">
+					<img
+						src="images/logo.svg"
+						alt="Tutor logo images"
+						class="navbar__logo"
+					/>
+				</a>
+				<div class="navbar__menu">
+					<ul class="navbar__list">
+						<li class="navbar__item">
+							<a href="#" class="navbar__link">Home</a>
+						</li>
+						<li class="navbar__item">
+							<a href="#chapters" class="navbar__link">Chapters</a>
+						</li>
+						<li class="navbar__item">
+							<a href="#summary" class="navbar__link">Summary</a>
+						</li>
+						<li class="navbar__item">
+							<a href="#takeaways" class="navbar__link">Takeaways</a>
+						</li>
+						<li class="navbar__item">
+							<a href="#author" class="navbar__link">Author</a>
+						</li>
+						<li class="navbar__item">
+							<a href="contact.html" class="navbar__link">Contact</a>
+						</li>
+						<li class="navbar__item navbar__item--social">
+							<a
+								href="https://www.facebook.com/"
+								class="navbar__social-link"
+								target="_blank"
+							>
+								<i class="fa-brands fa-facebook"></i>
+							</a>
+						</li>
+						<li class="navbar__item navbar__item--social">
+							<a
+								href="https://www.tiktok.com/"
+								class="navbar__social-link"
+								target="_blank"
+							>
+								<i class="fa-brands fa-tiktok"></i>
+							</a>
+						</li>
+					</ul>
+				</div>
+
+				<!-- Mobile Menu Overlay -->
+				<nav class="navbar__mobile" aria-label="Mobile navigation">
+					<!-- Mobile Hamburger Button -->
+					<button class="navbar__toggle" aria-label="Toggle Menu">
+						<i class="fas fa-bars fa-2x"></i>
+					</button>
+
+					<!-- Mobile Menu Items -->
+					<div class="navbar__mobile-menu">
+						<ul class="navbar__mobile-list">
+							<li class="navbar__item">
+								<a href="#" class="navbar__link">Home</a>
+							</li>
+							<li class="navbar__item">
+								<a href="#chapters" class="navbar__link">Chapters</a>
+							</li>
+							<li class="navbar__item">
+								<a href="#summary" class="navbar__link">Summary</a>
+							</li>
+							<li class="navbar__item">
+								<a href="#takeaways" class="navbar__link">Takeaways</a>
+							</li>
+							<li class="navbar__item">
+								<a href="#author" class="navbar__link">Author</a>
+							</li>
+							<li class="navbar__item">
+								<a href="contact.html" class="navbar__link">Contact</a>
+							</li>
+							<li class="navbar__item navbar__item--social">
+								<a
+									href="https://www.facebook.com/"
+									class="navbar__social-link"
+									target="_blank"
+								>
+									<i class="fa-brands fa-facebook"></i>
+								</a>
+							</li>
+							<li class="navbar__item navbar__item--social">
+								<a
+									href="https://www.tiktok.com/"
+									class="navbar__social-link"
+									target="_blank"
+								>
+									<i class="fa-brands fa-tiktok"></i>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</nav>
+			</div>
+		</nav>
 		<script src="js/script.js"></script>
 	</body>
 </html>
