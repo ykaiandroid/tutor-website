@@ -114,6 +114,16 @@ img {
 	background-color: white;
 }
 
+.text-primary {
+	/* Typography */
+	color: var(--primary-color);
+}
+
+.text-secondary {
+	/* Typography */
+	color: var(--secondary-color);
+}
+
 .section {
 	margin: 4rem 0;
 }
@@ -593,6 +603,35 @@ img {
 	}
 }
 
+/* ====================
+	 TAKEAWAYS COMPONENTS
+	 ==================== */
+
+/* === TAKEAWAYS SECTION - ELEMENT === */
+.takeaways__card-grid {
+	/* Layout Properties */
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 2rem;
+
+	/* Box Model */
+	padding: 1.5rem 0;
+}
+
+.takeaways__card {
+	/* Layout Properties */
+	flex-direction: row;
+	align-items: center;
+
+	/* Typography */
+	text-align: left;
+}
+
+.takeaways__card-icon {
+	/* Box Model */
+	margin-right: 1rem;
+}
+
 @media (max-width: 992px) {
 	/* === HERO ELEMENTS === */
 	.hero {
@@ -622,6 +661,12 @@ img {
 
 	/* === CHAPTERS SECTION - BLOCK === */
 	.chapter-cards {
+		/* Layout Properties */
+		grid-template-columns: 1fr;
+	}
+
+	/* === TAKEAWAYS SECTION - ELEMENT === */
+	.takeaways__card-grid {
 		/* Layout Properties */
 		grid-template-columns: 1fr;
 	}
