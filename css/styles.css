@@ -96,6 +96,28 @@ img {
 	transform: scale(1.03);
 }
 
+.card {
+	/* Layout Properties */
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+
+	/* Box Model */
+	padding: 2rem 1.75rem;
+
+	/* Typography */
+	text-align: center;
+
+	/* Visual Effects */
+	box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.3);
+	background-color: white;
+}
+
+.section {
+	margin: 4rem 0;
+}
+
 .section-header {
 	/* Box Model */
 	max-width: 750px;
@@ -324,6 +346,10 @@ img {
 	padding-bottom: 8rem;
 }
 
+/* ================
+	 LEARN COMPONENTS
+	 ================ */
+
 /* === LEARN SECTION - BLOCK === */
 .learn {
 }
@@ -374,6 +400,36 @@ img {
 	margin: 0.5rem 0;
 	/* Typography */
 	font-size: 1rem;
+	font-weight: 700;
+}
+
+/* ================
+	 CHAPTERS COMPONENTS
+	 ================ */
+
+/* === CHAPTERS SECTION - BLOCK === */
+.chapter-cards {
+	/* Layout Properties */
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 2rem;
+
+	/* Box Model */
+	padding: 1rem 0 4rem;
+}
+
+/* === CHAPTERS SECTION - ELEMENT === */
+.chapters__card-images {
+	/* Box Model */
+	width: 130px;
+	margin-top: 1rem;
+}
+.chapters__card-title {
+	/* Box Model */
+	margin: 1rem 0;
+
+	/* Typography */
+	font-size: 1.25rem;
 	font-weight: 700;
 }
 
@@ -430,6 +486,12 @@ img {
 	.learn__topics {
 		/* Layout Properties */
 		grid-template-columns: repeat(2, 1fr);
+	}
+
+	/* === CHAPTERS SECTION - BLOCK === */
+	.chapter-cards {
+		/* Layout Properties */
+		grid-template-columns: 1fr;
 	}
 }
 
