@@ -632,6 +632,65 @@ img {
 	margin-right: 1rem;
 }
 
+/* ===========================
+	 DETAILS | AUTHOR COMPONENTS
+	 =========================== */
+
+/* === DETAILS | AUTHOR SECTION - ELEMENT === */
+.details-flex {
+	/* Layout Properties */
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4rem;
+}
+
+:is(.details__image, .author-info__image) {
+	/* Box Model */
+	width: 100%;
+	max-width: 500px;
+}
+
+:is(.details__heading, .author-info__heading) {
+	/* Box Model */
+	margin-bottom: 0.5rem;
+
+	/* Typography */
+	font-size: 2rem;
+	font-weight: 700;
+}
+
+:is(.details__heading-border, .author-info__heading-border) {
+	/* Box Model */
+	margin: 0;
+}
+
+:is(.details__text, .author-info__text) {
+	/* Box Model */
+	margin: 1rem 0 2rem;
+}
+
+.author-info__container {
+	/* Layout Properties */
+	display: flex;
+	flex-direction: row-reverse;
+}
+
+.author-info__list {
+	/* Box Model */
+	margin-bottom: 2rem;
+}
+
+.author-info__list-item {
+	/* Typography */
+	line-height: 2;
+}
+
+.author-info__list-icon {
+	/* Box Model */
+	margin-right: 0.5rem;
+}
+
 @media (max-width: 992px) {
 	/* === HERO ELEMENTS === */
 	.hero {
@@ -669,6 +728,13 @@ img {
 	.takeaways__card-grid {
 		/* Layout Properties */
 		grid-template-columns: 1fr;
+	}
+
+	/* === DETAILS | AUTHOR SECTION - ELEMENT === */
+	.details-flex {
+		/* Layout Properties */
+		flex-direction: column;
+		gap: 2rem;
 	}
 }
 
