@@ -13,7 +13,7 @@
    ===================== */
 :root {
 	--primary-color: #fc5d66;
-	--seconday-color: #ffc05a;
+	--secondary-color: #ffc05a;
 	--light-color: #f9fafb;
 	--dark-color: #272d35;
 }
@@ -824,6 +824,96 @@ img {
 	border-radius: 32px;
 }
 
+/* =================
+	 SOCIAL COMPONENTS
+	 ================= */
+
+/* === SOCIAL SECTION - BLOCK === */
+.social {
+	/* Box Model */
+	padding: 6rem 2rem;
+	margin-bottom: 0;
+
+	/* Typography */
+	color: white;
+	text-align: center;
+	font-size: 1.7rem;
+
+	/* Visual Effects */
+	background-color: var(--dark-color);
+}
+
+/* === SOCIAL SECTION - ELEMENTS === */
+.social__link {
+	/* Typography */
+	color: white;
+}
+
+.social__link:hover {
+	/* Typography */
+	color: var(--secondary-color);
+}
+
+.social__text {
+	/* Box Model */
+	margin-bottom: 2rem;
+}
+
+.social__icons {
+	/* Layout Properties */
+	display: flex;
+	justify-content: center;
+	gap: 1rem;
+
+	/* Box Model */
+	margin-top: 2rem;
+}
+
+/* =================
+	 FOOTER COMPONENTS
+	 ================= */
+
+/* === FOOTER SECTION - BLOCK === */
+.footer {
+	/* Typography */
+	color: white;
+
+	/* Box Model */
+	padding: 0.5rem 2rem;
+	border-top: 1px solid #384653;
+
+	/* Visual Effects */
+	background-color: var(--dark-color);
+}
+
+/* === FOOTER SECTION - ELEMENTS === */
+.footer__container {
+	/* Layout Properties */
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+.footer__links {
+	/* Layout Properties */
+	display: flex;
+	justify-content: center;
+	gap: 1rem;
+
+	/* Box Model */
+	margin: 2rem 0;
+}
+
+.footer__link {
+	/* Typography */
+	color: white;
+}
+
+.footer__link:hover {
+	/* Typography */
+	color: var(--secondary-color);
+}
+
 @media (max-width: 992px) {
 	/* === HERO ELEMENTS === */
 	.hero {
@@ -907,6 +997,35 @@ img {
 	.info__text {
 		/* Typography */
 		font-size: 1rem;
+	}
+
+	/* === SOCIAL SECTION - ELEMENTS === */
+	.social__icons {
+		/* Layout Properties */
+		flex-wrap: wrap;
+
+		/* Typography */
+		font-size: 2rem;
+	}
+
+	.social__text {
+		/* Typography */
+		font-size: 1.2rem;
+	}
+
+	/* === FOOTER SECTION - BLOCK === */
+	.footer {
+		/* Box Model */
+		padding: 0.5rem 1rem;
+	}
+
+	/* === FOOTER SECTION - ELEMENTS === */
+	.footer__container {
+		/* Layout Properties */
+		flex-direction: column;
+
+		/* Typography */
+		text-align: center;
 	}
 }
 

@@ -28,6 +28,8 @@ document.addEventListener("DOMContentLoaded", () => {
 	observer.observe(heroHeading);
 });
 
+document.querySelector("#year").textContent = new Date().getFullYear();
+
 // window.addEventListener("scroll", () => {
 // 	const navbar = document.querySelector(".navbar");
 
