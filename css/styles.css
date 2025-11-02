@@ -691,6 +691,139 @@ img {
 	margin-right: 0.5rem;
 }
 
+/* ===========================
+	 STATS COMPONENTS
+	 =========================== */
+
+/* === STATS SECTION - BLOCK === */
+.stats {
+	/* Typography */
+	color: white;
+
+	/* Visual Effects */
+	background: black url("../images/stats-background.jpg") no-repeat center
+		center/cover;
+}
+
+/* === STATS SECTION - ELEMENT === */
+.stats__container {
+	/* Layout Properties */
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	/* Box Model */
+	padding: 4rem 2rem;
+}
+
+.stats__image {
+	/* Box Model */
+	width: 100%;
+	max-width: 500px;
+}
+
+.stats__content {
+	/* Box Model */
+	max-width: 500px;
+}
+
+.stats__numbers {
+	/* Layout Properties */
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 2rem;
+
+	/* Box Model */
+	margin: 2rem 0;
+
+	/* Typography */
+	text-align: center;
+}
+
+.stats__value {
+	/* Typography */
+	font-size: 3rem;
+	font-weight: 700;
+}
+
+.stats__label {
+	/* Typography */
+	font-size: 0.8rem;
+}
+
+.stats__description {
+	/* Box Model */
+	margin-bottom: 2rem;
+
+	/* Typography */
+	font-size: 1.2rem;
+	text-align: center;
+}
+
+.stats__button {
+	/* Layout Properties */
+	display: block;
+
+	/* Box Model */
+	width: 200px;
+	margin: 0 auto;
+
+	/* Typography */
+	text-align: center;
+}
+
+/* ===========================
+	 NEWSLETTER COMPONENTS
+	 =========================== */
+
+/* === NEWSLETTER SECTION - BLOCK === */
+.newsletter {
+	/* Box Model */
+	margin: 0 2rem;
+
+	/* Typography */
+	text-align: center;
+}
+/* === NEWSLETTER SECTION - ELEMENT === */
+.newsletter__container {
+	/* Layout Properties */
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 1rem;
+
+	/* Box Model */
+	border: 1px solid #eee;
+	padding: 4rem 2rem;
+
+	/* Visual Effects */
+	background-color: var(--light-color);
+}
+
+.newsletter__title {
+	/* Typography */
+	font-size: 2rem;
+	font-weight: 700;
+}
+
+.newsletter__description {
+	/* Box Model */
+	max-width: 600px;
+}
+
+.newsletter__input {
+	/* Box Model */
+	width: 100%;
+	max-width: 400px;
+	padding: 1rem 2rem;
+	margin: 1rem 0;
+	border: 1px solid #ccc;
+	border-radius: 32px;
+}
+
 @media (max-width: 992px) {
 	/* === HERO ELEMENTS === */
 	.hero {
@@ -719,19 +852,15 @@ img {
 	}
 
 	/* === CHAPTERS SECTION - BLOCK === */
-	.chapter-cards {
-		/* Layout Properties */
-		grid-template-columns: 1fr;
-	}
-
 	/* === TAKEAWAYS SECTION - ELEMENT === */
-	.takeaways__card-grid {
+	:is(.chapter-cards, .takeaways__card-grid) {
 		/* Layout Properties */
 		grid-template-columns: 1fr;
 	}
 
 	/* === DETAILS | AUTHOR SECTION - ELEMENT === */
-	.details-flex {
+	/* === STATS SECTION - ELEMENT === */
+	:is(.details-flex, .stats__container) {
 		/* Layout Properties */
 		flex-direction: column;
 		gap: 2rem;
@@ -740,7 +869,8 @@ img {
 
 @media (max-width: 768px) {
 	/* === NAVBAR - ELEMENTS === */
-	.navbar__menu {
+	/* === INFO SECTION - ELEMENT === */
+	:is(.navbar__menu, .info__image-area) {
 		/* Layout Properties */
 		display: none;
 	}
@@ -762,11 +892,6 @@ img {
 	.info__container {
 		/* Layout Properties */
 		flex-direction: column;
-	}
-
-	.info__image-area {
-		/* Layout Properties */
-		display: none;
 	}
 
 	.info__content {
@@ -814,5 +939,38 @@ img {
 	.summary__container {
 		/* Box Model */
 		padding: 0;
+	}
+
+	/* === DETAILS | AUTHOR SECTION - ELEMENT === */
+	/* === NEWSLETTER SECTION - ELEMENT === */
+	:is(.details__container, .author-info__container) {
+		/* Box Model */
+		padding: 0 1.5rem;
+	}
+
+	/* === STATS SECTION - ELEMENT === */
+	/* === NEWSLETTER SECTION - ELEMENT === */
+	:is(.stats__container, .newsletter__container) {
+		/* Box Model */
+		padding: 1.5rem 0;
+	}
+
+	/* === STATS SECTION - ELEMENT === */
+	.stats__numbers {
+		/* Layout Properties */
+		flex-direction: column;
+	}
+
+	/* === NEWSLETTER SECTION - ELEMENT === */
+	.newsletter__title {
+		/* Box Model */
+		margin-top: 1.5rem;
+
+		/* Typography */
+		font-size: 1.5rem;
+	}
+	.newsletter__description {
+		/* Layout Properties */
+		display: none;
 	}
 }
