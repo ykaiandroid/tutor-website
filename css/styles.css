@@ -1115,7 +1115,7 @@ img {
 	background-color: var(--primary-color);
 }
 
-/* === INNER HEADER - SECTION === */
+/* === INNER HEADER - ELEMENT === */
 .inner-header__title {
 	/* Box Model */
 	margin-bottom: 1rem;
@@ -1123,4 +1123,140 @@ img {
 	/* Typography */
 	font-size: 2.5rem;
 	font-weight: 700;
+}
+
+/* ===============================
+	 CONTACT-FORM SECTION COMPONENTS
+	 =============================== */
+
+/* === CONTACT-FORM SECTION - BLOCK === */
+.contact-form {
+}
+
+/* === CONTACT-FORM SECTION - ELEMENT === */
+.contact-form__text {
+	/* Box Model */
+	margin-bottom: 3rem;
+}
+
+:is(.form-content__input, .form-content__textarea) {
+	/* Layout Properties */
+	display: block;
+
+	/* Box Model */
+	width: 100%;
+	margin: 1.5rem 0;
+	padding: 1.2rem 1rem;
+	border: 1px solid #ccc;
+
+	/* Typography */
+	font-family: inherit;
+	font-size: medium;
+}
+
+.form-content__textarea {
+	/* Box Model */
+	height: 200px;
+}
+
+.form-content__button {
+	/* Layout Properties */
+	display: block;
+
+	/* Box Model */
+	width: 100%;
+	margin: 0 auto;
+
+	/* Typography */
+	font-family: inherit;
+	font-size: inherit;
+}
+
+.location__heading {
+	/* Box Model */
+	margin-bottom: 1rem;
+
+	/* Typography */
+	font-size: 2rem;
+	font-weight: 700;
+}
+
+.location__description {
+	/* Box Model */
+	margin-bottom: 2rem;
+}
+
+.location__map {
+	/* Layout Properties */
+	position: relative;
+	overflow: hidden;
+
+	/* Box Model */
+	margin-bottom: 3rem;
+	padding-bottom: 50%;
+}
+
+.location__iframe {
+	/* Layout */
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	/* Styling */
+	border: 0;
+	border-radius: 0.25rem;
+}
+
+.map-loading {
+	/* Layout Properties */
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	z-index: 1;
+
+	/* Box Model */
+	width: 100%;
+	height: 450px;
+
+	/* Visual Effects */
+	background-color: rgba(255, 255, 255, 0.95);
+	backdrop-filter: blur(5px);
+}
+
+.map-loading__text {
+	/* Box Model */
+	margin-top: 15px;
+
+	/* Typography */
+	color: #333;
+	font-size: 16px;
+	font-weight: 500;
+}
+
+/* Spinner animation */
+.spinner {
+	/* Box Model */
+	width: 50px;
+	height: 50px;
+	border: 5px solid #f3f3f3;
+	border-top: 5px solid #4285f4; /* Google blue */
+	border-radius: 50%;
+
+	/* Visual Effects */
+	animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+	/* Visual Effects */
+	0% {
+		transform: rotate(0deg);
+	}
+	100% {
+		transform: rotate(360deg);
+	}
 }
