@@ -72,14 +72,14 @@ img {
 
 	/* Box Model */
 	padding: 1.3rem 2.3rem;
-	border: 1px solid var(--seconday-color);
+	border: 1px solid var(--secondary-color);
 	border-radius: 32px;
 
 	/* Typography */
 	color: var(--dark-color);
 
 	/* Visual Effects */
-	background-color: var(--seconday-color);
+	background-color: var(--secondary-color);
 	transition: all 0.2s ease;
 	cursor: pointer;
 }
@@ -207,7 +207,7 @@ img {
 
 :is(.navbar__link, .navbar__social-link):hover {
 	/* Typography */
-	color: var(--seconday-color);
+	color: var(--secondary-color);
 
 	/* Visual Effects */
 	transform: scale(1.1);
@@ -572,35 +572,7 @@ img {
 	margin-right: 0.5rem;
 
 	/* Typography */
-	color: var(--seconday-color);
-}
-
-/* ==========================
-	 MEDIA QUERIES (Responsive)
-	 ========================== */
-@media (max-width: 1200px) {
-	/* === HERO ELEMENTS === */
-	.hero__container--flex {
-		/* Layout Properties */
-		gap: 2rem;
-	}
-
-	.hero__image {
-		/* Box Model */
-		max-width: 500px;
-		margin-right: 0;
-	}
-
-	.hero__heading {
-		/* Typography */
-		font-size: 3rem;
-	}
-
-	/* === LEARN SECTION - ELEMENT === */
-	.learn__topics {
-		/* Layout Properties */
-		grid-template-columns: repeat(3, 1fr);
-	}
+	color: var(--secondary-color);
 }
 
 /* ====================
@@ -914,6 +886,34 @@ img {
 	color: var(--secondary-color);
 }
 
+/* ==========================
+	 MEDIA QUERIES (Responsive)
+	 ========================== */
+@media (max-width: 1200px) {
+	/* === HERO ELEMENTS === */
+	.hero__container--flex {
+		/* Layout Properties */
+		gap: 2rem;
+	}
+
+	.hero__image {
+		/* Box Model */
+		max-width: 500px;
+		margin-right: 0;
+	}
+
+	.hero__heading {
+		/* Typography */
+		font-size: 3rem;
+	}
+
+	/* === LEARN SECTION - ELEMENT === */
+	.learn__topics {
+		/* Layout Properties */
+		grid-template-columns: repeat(3, 1fr);
+	}
+}
+
 @media (max-width: 992px) {
 	/* === HERO ELEMENTS === */
 	.hero {
@@ -1092,4 +1092,35 @@ img {
 		/* Layout Properties */
 		display: none;
 	}
+}
+
+/* ========================================================
+	 										CONTACT HTML PAGES
+	 ======================================================== */
+
+/* =======================
+	 INNER HEADER COMPONENTS
+	 ======================= */
+
+/* === INNER HEADER - BLOCK === */
+.inner-header {
+	/* Box Model */
+	height: 250px;
+	padding-top: 8rem;
+
+	/* Typography */
+	color: white;
+
+	/* Visual Effects */
+	background-color: var(--primary-color);
+}
+
+/* === INNER HEADER - SECTION === */
+.inner-header__title {
+	/* Box Model */
+	margin-bottom: 1rem;
+
+	/* Typography */
+	font-size: 2.5rem;
+	font-weight: 700;
 }
