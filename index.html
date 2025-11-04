@@ -6,7 +6,7 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 		<link
-			href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+			href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800;1,300..800&display=swap"
 			rel="stylesheet"
 		/>
 		<link
@@ -21,23 +21,18 @@
 		<title>Welcome To Tutor</title>
 	</head>
 	<body>
-		<!-- ============== -->
-		<!-- NAVBAR SECTION -->
-		<!-- ============== -->
-
-		<nav class="navbar">
+		<!-- ================= -->
+		<!-- NAVBAR NAVIGATION -->
+		<!-- ================= -->
+		<nav class="navbar" role="navigation" aria-label="Main navigation menu">
 			<div class="container navbar__container--flex">
-				<a href="index.html" class="navbar__brand">
-					<img
-						src="images/logo.svg"
-						alt="Tutor logo images"
-						class="navbar__logo"
-					/>
+				<a href="/" class="navbar__brand" aria-label="Tutor Home">
+					<img src="images/logo.svg" alt="Tutor logo" class="navbar__logo" />
 				</a>
 				<div class="navbar__menu">
 					<ul class="navbar__list">
 						<li class="navbar__item">
-							<a href="#" class="navbar__link">Home</a>
+							<a href="/" class="navbar__link">Home</a>
 						</li>
 						<li class="navbar__item">
 							<a href="#chapters" class="navbar__link">Chapters</a>
@@ -59,6 +54,7 @@
 								href="https://www.facebook.com/"
 								class="navbar__social-link"
 								target="_blank"
+								aria-label="Visit us on Facebook (opens in a new tab)"
 							>
 								<i class="fa-brands fa-facebook"></i>
 							</a>
@@ -68,6 +64,7 @@
 								href="https://www.tiktok.com/"
 								class="navbar__social-link"
 								target="_blank"
+								aria-label="Visit us on TikTok (opens in a new tab)"
 							>
 								<i class="fa-brands fa-tiktok"></i>
 							</a>
@@ -75,18 +72,31 @@
 					</ul>
 				</div>
 
-				<!-- Mobile Menu Overlay -->
-				<nav class="navbar__mobile" aria-label="Mobile navigation">
-					<!-- Mobile Hamburger Button -->
-					<button class="navbar__toggle" aria-label="Toggle Menu">
+				<!-- =========== -->
+				<!-- Mobile Menu -->
+				<!-- =========== -->
+				<nav class="navbar__mobile" aria-label="Mobile navigation menu">
+					<!-- ================ -->
+					<!-- Hamburger button -->
+					<!-- ================ -->
+					<button
+						class="navbar__toggle"
+						aria-label="Toggle navigation menu"
+						aria-expanded="false"
+						aria-controls="navbar__mobile-menu"
+						tabindex="0"
+						role="button"
+					>
 						<i class="fas fa-bars fa-2x"></i>
 					</button>
 
+					<!-- ================= -->
 					<!-- Mobile Menu Items -->
-					<div class="navbar__mobile-menu">
+					<!-- ================= -->
+					<div id="navbar__mobile-menu" class="navbar__mobile-menu">
 						<ul class="navbar__mobile-list">
 							<li class="navbar__item">
-								<a href="#" class="navbar__link">Home</a>
+								<a href="/" class="navbar__link">Home</a>
 							</li>
 							<li class="navbar__item">
 								<a href="#chapters" class="navbar__link">Chapters</a>
@@ -108,6 +118,7 @@
 									href="https://www.facebook.com/"
 									class="navbar__social-link"
 									target="_blank"
+									aria-label="Visit us on Facebook (opens in a new tab)"
 								>
 									<i class="fa-brands fa-facebook"></i>
 								</a>
@@ -117,6 +128,7 @@
 									href="https://www.tiktok.com/"
 									class="navbar__social-link"
 									target="_blank"
+									aria-label="Visit us on TikTok (opens in a new tab)"
 								>
 									<i class="fa-brands fa-tiktok"></i>
 								</a>
@@ -126,10 +138,10 @@
 				</nav>
 			</div>
 		</nav>
-		<!-- ============ -->
-		<!-- HERO SECTION -->
-		<!-- ============ -->
 
+		<!-- =================== -->
+		<!-- HEADER HERO SECTION -->
+		<!-- =================== -->
 		<header class="hero">
 			<div class="container hero__container--flex">
 				<div class="hero__content">
@@ -170,10 +182,10 @@
 				/>
 			</svg>
 		</header>
+
 		<!-- ============= -->
 		<!-- LEARN SECTION -->
 		<!-- ============= -->
-
 		<section class="learn">
 			<div class="learn__container container">
 				<header class="learn__header section-header">
@@ -316,10 +328,10 @@
 				</div>
 			</div>
 		</section>
-		<!-- ====================== -->
-		<!-- COURSE CHAPTER SECTION -->
-		<!-- ====================== -->
 
+		<!-- ================ -->
+		<!-- CHAPTERS SECTION -->
+		<!-- ================ -->
 		<section class="chapters section" id="chapters">
 			<div class="container">
 				<div class="section-header">
@@ -336,7 +348,7 @@
 						<img
 							class="chapters__card-images"
 							src="images/chapters-icon-1.svg"
-							alt="chapter 1"
+							alt="Chapter 1: Setting Clear Objectives icon"
 						/>
 						<h3 class="chapters__card-title">Setting Clear Objectives</h3>
 						<p class="chapters__card-text">
@@ -348,7 +360,7 @@
 						<img
 							class="chapters__card-images"
 							src="images/chapters-icon-2.svg"
-							alt="chapter 2"
+							alt="Chapter 2: Content Creation Strategies icon"
 						/>
 						<h3 class="chapters__card-title">Content Creation Strategies</h3>
 						<p class="chapters__card-text">
@@ -360,7 +372,7 @@
 						<img
 							class="chapters__card-images"
 							src="images/chapters-icon-3.svg"
-							alt="chapter 3"
+							alt="Chapter 3: Coding Essentials icon"
 						/>
 						<h3 class="chapters__card-title">Coding Essentials</h3>
 						<p class="chapters__card-text">
@@ -371,10 +383,10 @@
 				</div>
 			</div>
 		</section>
-		<!-- ====================== -->
-		<!-- COURSE SUMMARY SECTION -->
-		<!-- ====================== -->
 
+		<!-- =============== -->
+		<!-- SUMMARY SECTION -->
+		<!-- =============== -->
 		<section class="summary" id="summary">
 			<div class="summary__container container">
 				<header class="summary__header section-header">
@@ -455,10 +467,10 @@
 				</div>
 			</div>
 		</section>
+
 		<!-- ============ -->
 		<!-- INFO SECTION -->
 		<!-- ============ -->
-
 		<section class="info" id="info">
 			<div class="info__container">
 				<div class="info__image-area"></div>
@@ -501,7 +513,6 @@
 		<!-- ================= -->
 		<!-- TAKEAWAYS SECTION -->
 		<!-- ================= -->
-
 		<section class="takeaways section" id="takeaways">
 			<div class="takeaways__container container">
 				<header class="takeaways__header section-header">
@@ -518,6 +529,7 @@
 					<article class="takeaways__card card">
 						<i
 							class="fas fa-rocket fa-3x takeaways__card-icon text-primary"
+							aria-hidden="true"
 						></i>
 						<p class="takeaways__card-text">
 							<strong class="takeaways__card-title">Enhanced Skills</strong> -
@@ -526,7 +538,10 @@
 					</article>
 
 					<article class="takeaways__card card">
-						<i class="fas fa-globe fa-3x takeaways__card-icon text-primary"></i>
+						<i
+							class="fas fa-globe fa-3x takeaways__card-icon text-primary"
+							aria-hidden="true"
+						></i>
 						<p class="takeaways__card-text">
 							<strong class="takeaways__card-title">Global Perspective</strong>
 							- Gain insights into industry trends and best practices
@@ -534,7 +549,10 @@
 					</article>
 
 					<article class="takeaways__card card">
-						<i class="fas fa-cloud fa-3x takeaways__card-icon text-primary"></i>
+						<i
+							class="fas fa-cloud fa-3x takeaways__card-icon text-primary"
+							aria-hidden="true"
+						></i>
 						<p class="takeaways__card-text">
 							<strong class="takeaways__card-title">Cloud Technology</strong> -
 							Explore the latest cloud technologies and tools
@@ -542,7 +560,10 @@
 					</article>
 
 					<article class="takeaways__card card">
-						<i class="fas fa-user fa-3x takeaways__card-icon text-primary"></i>
+						<i
+							class="fas fa-user fa-3x takeaways__card-icon text-primary"
+							aria-hidden="true"
+						></i>
 						<p class="takeaways__card-text">
 							<strong class="takeaways__card-title">Networking </strong> -
 							Connect with fellow professionals and expand your network
@@ -550,7 +571,10 @@
 					</article>
 
 					<article class="takeaways__card card">
-						<i class="fas fa-cog fa-3x takeaways__card-icon text-primary"></i>
+						<i
+							class="fas fa-cog fa-3x takeaways__card-icon text-primary"
+							aria-hidden="true"
+						></i>
 						<p class="takeaways__card-text">
 							<strong class="takeaways__card-title">Problem-Solving</strong> -
 							Enhance your problem-solving abilities and critical thinking
@@ -561,6 +585,7 @@
 					<article class="takeaways__card card">
 						<i
 							class="fas fa-server fa-3x takeaways__card-icon text-primary"
+							aria-hidden="true"
 						></i>
 						<p class="takeaways__card-text">
 							<strong class="takeaways__card-title"
@@ -573,10 +598,10 @@
 				</div>
 			</div>
 		</section>
-		<!-- ============== -->
-		<!-- COURSE DETAILS -->
-		<!-- ============== -->
 
+		<!-- =============== -->
+		<!-- DETAILS SECTION -->
+		<!-- =============== -->
 		<section class="details section" id="details">
 			<div class="details__container container details-flex">
 				<div class="details__image-area">
@@ -601,10 +626,10 @@
 				</article>
 			</div>
 		</section>
-		<!-- =========== -->
-		<!-- AUTHOR INFO -->
-		<!-- =========== -->
 
+		<!-- =================== -->
+		<!-- AUTHOR INFO SECTION -->
+		<!-- =================== -->
 		<section class="author-info section" id="author">
 			<div class="author-info__container container details-flex">
 				<div class="author-info__image-area">
@@ -630,6 +655,7 @@
 						<li class="author-info__list-item">
 							<i
 								class="fas fa-chevron-circle-right author-info__list-icon text-primary"
+								aria-hidden="true"
 							></i>
 							<strong class="author-info__list-title"> Expertise: </strong>
 							<span class="author-info__list-description"
@@ -639,6 +665,7 @@
 						<li class="author-info__list-item">
 							<i
 								class="fas fa-chevron-circle-right author-info__list-icon text-primary"
+								aria-hidden="true"
 							></i>
 							<strong class="author-info__list-title">Experience:</strong>
 							<span class="author-info__list-description"
@@ -648,6 +675,7 @@
 						<li class="author-info__list-item">
 							<i
 								class="fas fa-chevron-circle-right author-info__list-icon text-primary"
+								aria-hidden="true"
 							></i>
 							<strong class="author-info__list-title">Skills:</strong>
 							<span class="author-info__list-description"
@@ -660,10 +688,10 @@
 				</article>
 			</div>
 		</section>
+
 		<!-- ============= -->
 		<!-- STATS SECTION -->
 		<!-- ============= -->
-
 		<section class="stats section" id="stats">
 			<div class="stats__container container">
 				<figure class="stats__image">
@@ -710,10 +738,10 @@
 				</div>
 			</div>
 		</section>
+
 		<!-- ================== -->
 		<!-- NEWSLETTER SECTION -->
 		<!-- ================== -->
-
 		<section
 			class="newsletter section"
 			id="newsletter"
@@ -748,11 +776,11 @@
 				</form>
 			</div>
 		</section>
+
 		<!-- ============== -->
 		<!-- SOCIAL SECTION -->
 		<!-- ============== -->
-
-		<section class="social section" id="social" aria-label="Social media">
+		<section class="social section" id="social" aria-label="Social media links">
 			<div class="social__container container">
 				<p class="social__text">
 					Follow us on social media for updates and news about our courses.
@@ -764,7 +792,7 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						class="social__link"
-						aria-label="Facebook"
+						aria-label="Follow us on Facebook (opens in a new tab)"
 					>
 						<i class="fa-brands fa-facebook fa-2x"></i>
 					</a>
@@ -773,7 +801,7 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						class="social__link"
-						aria-label="Twitter"
+						aria-label="Follow us on Twitter (opens in a new tab)"
 					>
 						<i class="fa-brands fa-twitter fa-2x"></i>
 					</a>
@@ -782,7 +810,7 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						class="social__link"
-						aria-label="Instagram"
+						aria-label="Follow us on Instagram (opens in a new tab)"
 					>
 						<i class="fa-brands fa-instagram fa-2x"></i>
 					</a>
@@ -791,7 +819,7 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						class="social__link"
-						aria-label="LinkedIn"
+						aria-label="Follow us on LinkedIn (opens in a new tab)"
 					>
 						<i class="fa-brands fa-linkedin fa-2x"></i>
 					</a>
@@ -800,7 +828,7 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						class="social__link"
-						aria-label="YouTube"
+						aria-label="Follow us on YouTube (opens in a new tab)"
 					>
 						<i class="fa-brands fa-youtube fa-2x"></i>
 					</a>
@@ -809,23 +837,23 @@
 						target="_blank"
 						rel="noopener noreferrer"
 						class="social__link"
-						aria-label="Pinterest"
+						aria-label="Follow us on Pinterest (opens in a new tab)"
 					>
 						<i class="fa-brands fa-pinterest fa-2x"></i>
 					</a>
 				</div>
 			</div>
 		</section>
-		<!-- ====== -->
-		<!-- FOOTER -->
-		<!-- ====== -->
 
+		<!-- ============== -->
+		<!-- FOOTER SECTION -->
+		<!-- ============== -->
 		<footer class="footer" id="footer">
 			<div class="footer__container container">
-				<nav class="footer__nav" aria-label="Footer links">
+				<nav class="footer__nav" aria-label="Footer navigation links">
 					<ul class="footer__links">
 						<li class="footer__item">
-							<a href="#" class="footer__link">Home</a>
+							<a href="/" class="footer__link">Home</a>
 						</li>
 						<li class="footer__item">
 							<a href="#" class="footer__link">Terms</a>
